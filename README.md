@@ -4,7 +4,7 @@
 
 ## Overview
 
-This project analyses the 2026 Belgian Grand Prix using data from the FastF1 API, examining race strategy, corrected driver-car pace, and tyre degradation. A key focus throughout is statistical - rigour every major finding is tested for robustness, and limitations (sample size, multicollinearity, omitted variable bias) are explicitly identified and, where possible, quantified rather than just noted.
+This project analyses the 2026 Belgian Grand Prix using data from the FastF1 API, examining race strategy, corrected driver-car pace, and tyre degradation. A key focus throughout is statistical rigour - every major finding is tested for robustness, and limitations (sample size, multicollinearity, omitted variable bias) are explicitly identified and, where possible, quantified rather than just noted.
 
 ## Key Research Questions
 
